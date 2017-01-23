@@ -5,4 +5,4 @@
 - 2017년
   - 1월
     - [2017-01-19 마크다운 문법](https://github.com/honggyu92/exam/wiki/2017-01-19-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EB%AC%B8%EB%B2%95)
-    - [2017-01-23]https://github.com/honggyu92/exam/wiki/2017.01.23(%EC%9B%94)
+    - [2017-01-23 오늘 정리]https://github.com/honggyu92/exam/wiki/2017.01.23(%EC%9B%94)
