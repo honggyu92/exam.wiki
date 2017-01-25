@@ -28,9 +28,10 @@
   * Master에 Merge로 합친다
 
 3. x12
-  * segment tag*feild/elemnet*feild/elemnet*feild/elemnet~  <- segment
-  * * -> feild separator/feild delimeter/element separator/element delimeter
-  * ~ -> segment separator/segment delimeter/segment terminator
-  * key word 정리
-  * java 줄바꿈, ""안에 "" 넣는 법
+  * Segment Tag*Feild/Elemnet*Feild/Elemnet*Feild/Elemnet~  <- Segment
+  * * -> Feild Separator/Feild Delimeter/Element Separator/Element Delimeter
+  * ~ -> Segment Separator/Segment Delimeter/Segment Terminator
+  * 구조 : Envelope(봉투), Functional Group(Group), Transaction Set(Message)
+  * Key Word 정리
+  * Java 줄바꿈, ""안에 "" 넣는 법
   * 스페인에서 소수 쓰는번
