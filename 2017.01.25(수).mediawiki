@@ -26,3 +26,11 @@
   * Feature Branch에 필요한 기능을 구현한다
   * Feature Branch의Commit 사항을 하나로 합친다
   * Master에 Merge로 합친다
+
+3. x12
+  * segment tag*feild/elemnet*feild/elemnet*feild/elemnet~  <- segment
+  * * -> feild separator/feild delimeter/element separator/element delimeter
+  * ~ -> segment separator/segment delimeter/segment terminator
+  * key word 정리
+  * java 줄바꿈, ""안에 "" 넣는 법
+  * 스페인에서 소수 쓰는번
