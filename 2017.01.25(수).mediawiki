@@ -29,8 +29,8 @@
 
 3. x12
   * Segment Tag*Feild/Elemnet*Feild/Elemnet*Feild/Elemnet~  <- Segment
-  * * -> Feild Separator/Feild Delimeter/Element Separator/Element Delimeter
-  * ~ -> Segment Separator/Segment Delimeter/Segment Terminator
+  * * -> Feild Separator/Feild Delimiter/Element Separator/Element Delimiter
+  * ~ -> Segment Separator/Segment Delimiter/Segment Terminator
   * 구조 : Envelope(봉투), Functional Group(Group), Transaction Set(Message)
   * Key Word 정리
   * Java 줄바꿈, ""안에 "" 넣는 법
