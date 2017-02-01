@@ -10,6 +10,7 @@
     - [2017-01-25 정리](https://github.com/honggyu92/exam/wiki/2017.01.25(%EC%88%98))
 
   - 2월
+    - [2017-02-01 정리](https://github.com/honggyu92/exam/wiki/2017.02.01(%EC%88%98))
 
 ###기타
 
