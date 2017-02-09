@@ -1,5 +1,5 @@
 1. Git과 GitHub의 동작 흐름
-
+ 
   * 먼저 SourceTree를 실행시키고 패치를 통해 Master를 최신으로 동기화 시킨다
   * A와 B가 같이 프로젝트를 진행하는 경우 (Master에서)
     - A가  5건 B가 7건을 Commit하고 A가 원격 저장소로 Push를 한 경우
