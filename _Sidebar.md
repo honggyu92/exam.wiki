@@ -22,3 +22,4 @@
 - [접근제한자, static, final](https://github.com/honggyu92/exam/wiki/%EC%A0%91%EA%B7%BC%EC%A0%9C%ED%95%9C%EC%9E%90,-static,-final)
 
 ### JAVA 공부
+- [Chapter5 참조 타입](https://github.com/honggyu92/exam/wiki/Chapter5-%EC%B0%B8%EC%A1%B0-%ED%83%80%EC%9E%85)
