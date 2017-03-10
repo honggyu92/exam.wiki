@@ -64,7 +64,8 @@
       }
     }
     ```
-  - Child.java
+ 
+ - Child.java
     ```
     public class Child extends Parent {
       private String name;
@@ -80,6 +81,7 @@
       }
     }
     ```
+
   - ChildExample.java
     ```
     public class ChildExample {
@@ -88,5 +90,6 @@
       }
     }
     ```
+
   - 답 : Parent(String nation) call -> Parent() call -> Child(String name) call -> Child() call
     
