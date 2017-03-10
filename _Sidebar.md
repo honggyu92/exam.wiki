@@ -23,3 +23,4 @@
 
 ### JAVA 공부
 - [Chapter5 참조 타입](https://github.com/honggyu92/exam/wiki/Chapter5-%EC%B0%B8%EC%A1%B0-%ED%83%80%EC%9E%85)
+- [Chapter6 클래스](https://github.com/honggyu92/exam/wiki/Chapter6-%ED%81%B4%EB%9E%98%EC%8A%A4)
