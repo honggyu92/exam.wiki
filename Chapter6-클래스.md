@@ -83,8 +83,7 @@
     }
     ````
 
-14. Member 클래스에 생성자 추가. 다음과 같이 Member 객체 생성 시 name, id를 외부에서 받은 값으로 <br>
- 초기화하려면 생성자를 어떻게 선언해야 하는가.
+14. Member 클래스에 생성자 추가. 다음과 같이 Member 객체 생성 시 name, id를 외부에서 받은 값으로 <br> 초기화하려면 생성자를 어떻게 선언해야 하는가.
   - Member user1 = new Member("홍길동", "hong");
   - Member user2 = new Member("강자바", "java");
     ```
