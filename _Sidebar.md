@@ -15,7 +15,7 @@
     - [2017-02-08 정리(2)](https://github.com/honggyu92/exam/wiki/2017.02.08(%EC%88%98)_2)
     - [2017-02-13 정리](https://github.com/honggyu92/exam/wiki/2017.02.13(%EC%9B%94))
 
-###기타
+### 기타
 
 - [Eclipse 색상 설정](https://github.com/honggyu92/exam/wiki/eclipse-%ED%8F%B0%ED%8A%B8-%EC%84%A4%EC%A0%95)
 - [Key Word 정리](https://github.com/honggyu92/exam/wiki/Key-word-%EC%A0%95%EB%A6%AC)
