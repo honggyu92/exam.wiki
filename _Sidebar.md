@@ -22,14 +22,5 @@
 - [접근제한자, static, final](https://github.com/honggyu92/exam/wiki/%EC%A0%91%EA%B7%BC%EC%A0%9C%ED%95%9C%EC%9E%90,-static,-final)
 - [Ditionary](https://github.com/honggyu92/exam/wiki/Ditionary)
 - [정규 표현식](https://github.com/honggyu92/exam/wiki/%EC%A0%95%EA%B7%9C-%ED%91%9C%ED%98%84%EC%8B%9D)
+- [JAVA 공부](https://github.com/honggyu92/exam/wiki/%EC%9E%90%EB%B0%94-%EA%B3%B5%EB%B6%80)
 
-### JAVA 공부
-- [Chapter5 참조 타입](https://github.com/honggyu92/exam/wiki/Chapter5-%EC%B0%B8%EC%A1%B0-%ED%83%80%EC%9E%85)
-- [Chapter6 클래스](https://github.com/honggyu92/exam/wiki/Chapter6-%ED%81%B4%EB%9E%98%EC%8A%A4)
-- [Chapter7 상속](https://github.com/honggyu92/exam/wiki/Chapter7-%EC%83%81%EC%86%8D)
-- [Chapter8 인터페이스](https://github.com/honggyu92/exam/wiki/Chapter8-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
-- [Chapter9 중첩 클래스와 중첩 인터페이스](https://github.com/honggyu92/exam/wiki/Chapter9-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EC%A4%91%EC%B2%A9-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
-- [Chapter10 예외 처리](https://github.com/honggyu92/exam/wiki/Chapter10-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
-- [Chapter11 기본 API 클래스](https://github.com/honggyu92/exam/wiki/Chapter11-%EA%B8%B0%EB%B3%B8-API-%ED%81%B4%EB%9E%98%EC%8A%A4)
-- [Chapter12 멀티 스레드](https://github.com/honggyu92/exam/wiki/Chapter12-%EB%A9%80%ED%8B%B0-%EC%8A%A4%EB%A0%88%EB%93%9C)
-- [Chapter13 제네릭](https://github.com/honggyu92/exam/wiki/Chapter13-%EC%A0%9C%EB%84%A4%EB%A6%AD)
