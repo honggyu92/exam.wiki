@@ -32,3 +32,4 @@
 - [Chapter10 예외 처리](https://github.com/honggyu92/exam/wiki/Chapter10-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
 - [Chapter11 기본 API 클래스](https://github.com/honggyu92/exam/wiki/Chapter11-%EA%B8%B0%EB%B3%B8-API-%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [Chapter12 멀티 스레드](https://github.com/honggyu92/exam/wiki/Chapter12-%EB%A9%80%ED%8B%B0-%EC%8A%A4%EB%A0%88%EB%93%9C)
+- [Chapter13 제네릭](https://github.com/honggyu92/exam/wiki/Chapter13-%EC%A0%9C%EB%84%A4%EB%A6%AD)
