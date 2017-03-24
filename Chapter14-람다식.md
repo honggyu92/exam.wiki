@@ -17,11 +17,11 @@
   - ( x,y ) -> Math.max(x,y) (O)
 
 4. 다음 코드는 컬파일 에러가 발생한다. 그 이유는?
-  - LamdaExample.java
+  - LambdaExample.java
     ```
     import java.util.function.IntSupplier;
 
-    public class LamdaExample {
+    public class LambdaExample {
       public static int method ( int x, int y ) {
         IntSupplier supplier = () -> {
           x *= 10;
@@ -40,11 +40,11 @@
   - 답 : x *= 10;에서 x는 final이기 때문에 수정할 수 없다.
 
 5. 다음은 배열 항목 중 최대값 또는 최소값을 찾는 코드이다. maxOrMin() 메소드의 매개값을 람다식으로 기술하라.
-  - LamdaExample2.java
+  - LambdaExample2.java
     ```
     import java.util.function.IntBinaryOperator;
 
-    public class LamdaExample2 {
+    public class LambdaExample2 {
       private static int[] scores = { 10, 50, 3 };
 	
       public static int maxOrMin(IntBinaryOperator operator) {
@@ -76,11 +76,11 @@
     ```
 
 6. 다음은 학생의 영어 평균 점수와 수학 평균 점수를 계산하는 코드이다. avg() 메소드를 선언하라.
-  - LamdaExample3.java
+  - LambdaExample3.java
     ```
     import java.util.function.ToIntFunction;
 
-    public class LamdaExample3 {
+    public class LambdaExample3 {
       private static Student[] students = {
         new Student("홍길동", 90, 96),
         new Student("신용권", 95, 93)
