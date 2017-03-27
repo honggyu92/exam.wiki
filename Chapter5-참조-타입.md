@@ -91,4 +91,64 @@
 		
 	}
 
-}
+  }
+  ```
+
+9. 당므은 키보드로부터 학생 수와 각 학생들의 점수를 입력받아서, 최고 점수 및 평균 점수를 구하는 프로그램이다.
+  ```
+  import java.util.Scanner;
+
+  public class Excercise09 {
+
+    public static void main(String[] args) {
+      boolean run = true;
+      int studentNumber = 0;
+      int[] scores = null;
+      Scanner sc = new Scanner(System.in);
+ 
+      while (run) {
+        System.out.println("------------------------------------------------------------");
+        System.out.println("1.학생수 | 2. 점수입력 | 3. 점수리스트 | 4. 분석 | 5. 종료 ");
+        System.out.println("------------------------------------------------------------");
+        System.out.println("선택> ");
+ 
+        int selectNum = sc.nextInt();
+ 
+        if (selectNum == 1) {
+          System.out.print("학생수> ");
+          studentNumber = sc.nextInt();
+          scores = new int[studentNumber];
+ 
+        } else if (selectNum == 2) {
+          for ( int i = 0; i < scores.length; i++ ) {
+            System.out.print("scores[" + i + "]>");
+            scores[i] = sc.nextInt();
+          }
+ 
+        } else if (selectNum == 3) {
+          for ( int i = 0; i < scores.length; i++ ) {
+          System.out.println("scores[" + i + "]:" + scores[i]);
+          }
+        } else if (selectNum == 4) {
+          int max = 0;
+          int sum = 0;
+          double avg = 0;
+          for ( int i = 0; i < scores.length; i++ ) {
+            max = (max < scores[i])? scores[i] : max;
+            sum += scores[i];
+          }
+          avg = (double) sum / studentNumber;
+          System.out.println("max: " + max);
+          System.out.println("avg: " + avg);
+ 
+        } else if (selectNum == 5) {
+          run = false;
+        }
+ 
+      }
+      System.out.println("Program Exit");
+
+    }
+
+  }
+  ```
